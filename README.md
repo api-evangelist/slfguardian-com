@@ -1,4 +1,4 @@
-# SLF Guardian (x402)
+# SLF Guardian
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SLF Guardian (x402) is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://slfguardian.com/
+SLF Guardian provides automated website security scanning, penetration testing, and continuous monitoring services. Their platform offers free passive checks, paid scanning plans, and an MCP API for AI agents to evaluate packages, commands, code, and domains. The company serves clients worldwide, offering external scanning, API testing, and compliance checks such as SOC2 and ISO‑27001.
+
+**Areas:** Security · Scanning · Penetration-Testing · API · Monitoring
+
+## SLF Guardian on APIs.io
+
+Everything profiled for SLF Guardian is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/slfguardian-com/](https://apis.io/providers/slfguardian-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [SLF Guardian API](https://apis.io/apis/slfguardian-com/slf-guardian-api/) — Pre-action security checks for agents and developers. Free API key: POST /v1/keys (500 checks per month). Paid plans: Starter $9/month (2,000 checks), Team…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SLF Guardian Agentic Access](https://apis.io/agentic-access/slfguardian-com/slfguardian-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SLF Guardian API Rules](https://apis.io/rules/slfguardian-com/slfguardian-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SLF Guardian Authentication](https://apis.io/security/slfguardian-com/slfguardian-com-authentication/)
+- [SLF Guardian Domain Security](https://apis.io/security/slfguardian-com/slfguardian-com-domain-security/)
+- [SLF Guardian Trust Center](https://apis.io/security/slfguardian-com/slfguardian-com-trust-center/)
+- [SLF Guardian Vulnerability Disclosure](https://apis.io/security/slfguardian-com/slfguardian-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SLF Guardian Plans Pricing](https://apis.io/plans/slfguardian-com/slfguardian-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://slfguardian.com/)
+- [Documentation](https://slfguardian.com/api)
+- [API reference](https://slfguardian.com/api)
+- [Pricing](https://slfguardian.com/scan)
+- [Changelog](https://slfguardian.com/changelog)
+- [Security](https://slfguardian.com/security)
+- [Compliance](https://slfguardian.com/security)
+- [Terms of service](https://slfguardian.com/terms-en)
+- [Privacy policy](https://slfguardian.com/privacy-en)
+- [Status](https://slfguardian.com/status)
+
+## API Evangelist rating
+
+**Kin Score 43.5** — developing · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 38.1 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 61.3 |
+
+**Agent readiness 16.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 36.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/slfguardian-com/](https://apis.io/providers/slfguardian-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SLF Guardian: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/slfguardian-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
